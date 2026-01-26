@@ -10,7 +10,7 @@
 		"start": "wrangler dev"
 	},
 	"devDependencies": {
-		"wrangler": "^4.28.0"
+		"wrangler": "^4.59.1"
 	},
 	"cloudflare": {
 		"bindings": {
